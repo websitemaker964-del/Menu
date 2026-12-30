@@ -1,0 +1,48 @@
+import type { Menu } from "./types"
+
+// المنيو الافتراضي: أمثلة فقط (أسعار وأسماء تجريبية). عدّليه من صفحة /#/admin أو غيّري هذا الملف مباشرة.
+export const defaultMenu: Menu = {
+  settings: {
+    name: "مطعم الديوانية",
+    tagline: "أطيب المشاوي والمأكولات الشرقية",
+    logo: "",
+    cover: "",
+    currency: "د.ع",
+    accent: "#c2410c",
+    theme: "light",
+    phone: "07700000000",
+    whatsapp: "9647700000000",
+    instagram: "",
+    address: "بغداد - شارع الرئيسي",
+    hours: "يومياً من 12 ظهراً إلى 12 منتصف الليل",
+    orderEnabled: true,
+    pin: "1234",
+  },
+  categories: [
+    { id: "c-starters", name: "المقبلات", nameEn: "Starters", emoji: "🥗" },
+    { id: "c-grills", name: "المشويات", nameEn: "Grills", emoji: "🍖" },
+    { id: "c-mains", name: "الأطباق الرئيسية", nameEn: "Main dishes", emoji: "🍛" },
+    { id: "c-desserts", name: "الحلويات", nameEn: "Desserts", emoji: "🍰" },
+    { id: "c-drinks", name: "المشروبات", nameEn: "Drinks", emoji: "🥤" },
+  ],
+  items: [
+    { id: "i1", categoryId: "c-starters", name: "حمص بالطحينة", nameEn: "Hummus", desc: "حمص كريمي مع زيت الزيتون والبابريكا", price: 3000, emoji: "🥣", tags: ["veg"], available: true },
+    { id: "i2", categoryId: "c-starters", name: "متبل باذنجان", nameEn: "Mutabbal", desc: "باذنجان مشوي مع الطحينة والثوم", price: 3500, emoji: "🍆", tags: ["veg"], available: true },
+    { id: "i3", categoryId: "c-starters", name: "فتوش", nameEn: "Fattoush", desc: "خضار طازجة مع خبز محمّص ودبس الرمان", price: 4000, emoji: "🥗", tags: ["veg", "new"], available: true },
+    { id: "i4", categoryId: "c-starters", name: "كبة مقلية", nameEn: "Fried kibbeh", desc: "٦ حبات محشوة باللحم والصنوبر", price: 5000, emoji: "🧆", tags: [], available: true },
+    { id: "i5", categoryId: "c-grills", name: "كباب عراقي", nameEn: "Iraqi kebab", desc: "٥ أسياخ من لحم الغنم المفروم مع الخبز والبصل والطماطم", price: 12000, emoji: "🍢", tags: ["popular"], available: true },
+    { id: "i6", categoryId: "c-grills", name: "تكّة لحم", nameEn: "Lamb tikka", desc: "مكعبات لحم غنم متبّلة تُشوى على الفحم", price: 14000, emoji: "🥩", tags: [], available: true },
+    { id: "i7", categoryId: "c-grills", name: "شيش طاووق", nameEn: "Shish tawook", desc: "صدور دجاج متبّلة بالليمون والثوم", price: 10000, oldPrice: 11500, emoji: "🍗", tags: [], available: true },
+    { id: "i8", categoryId: "c-grills", name: "مشاوي مشكّلة", nameEn: "Mixed grill", desc: "تشكيلة تكفي شخصين: كباب، تكّة، شيش طاووق", price: 28000, emoji: "🍖", tags: ["popular"], available: true },
+    { id: "i9", categoryId: "c-mains", name: "مندي دجاج", nameEn: "Chicken mandi", desc: "رز بهارات مع دجاج مدخّن وصلصة", price: 11000, emoji: "🍛", tags: ["spicy"], available: true },
+    { id: "i10", categoryId: "c-mains", name: "برياني لحم", nameEn: "Lamb biryani", desc: "رز بسمتي مع لحم الغنم وبهارات هندية", price: 13000, emoji: "🍚", tags: ["spicy"], available: false },
+    { id: "i11", categoryId: "c-mains", name: "مقلوبة", nameEn: "Maqluba", desc: "رز وخضار ولحم مقلوبة بطريقة تقليدية", price: 10000, emoji: "🍲", tags: [], available: true },
+    { id: "i12", categoryId: "c-desserts", name: "كنافة بالجبن", nameEn: "Knafeh", desc: "كنافة ناعمة بالجبنة والقطر", price: 6000, emoji: "🧁", tags: ["popular"], available: true },
+    { id: "i13", categoryId: "c-desserts", name: "بقلاوة", nameEn: "Baklava", desc: "٤ قطع بالفستق الحلبي", price: 5000, emoji: "🍯", tags: [], available: true },
+    { id: "i14", categoryId: "c-desserts", name: "أم علي", nameEn: "Om Ali", desc: "حلى دافئ بالحليب والمكسرات", price: 4500, emoji: "🍮", tags: ["new"], available: true },
+    { id: "i15", categoryId: "c-drinks", name: "عصير برتقال طازج", nameEn: "Fresh orange juice", desc: "برتقال معصور عند الطلب", price: 3000, emoji: "🍊", tags: ["veg"], available: true },
+    { id: "i16", categoryId: "c-drinks", name: "لبن عيران", nameEn: "Ayran", desc: "لبن بارد منعش", price: 1500, emoji: "🥛", tags: [], available: true },
+    { id: "i17", categoryId: "c-drinks", name: "شاي عراقي", nameEn: "Iraqi tea", desc: "استكان شاي مهيّل", price: 1000, emoji: "🍵", tags: [], available: true },
+    { id: "i18", categoryId: "c-drinks", name: "مياه معدنية", nameEn: "Water", desc: "", price: 500, emoji: "💧", tags: [], available: true },
+  ],
+}
